@@ -567,6 +567,29 @@ button,.btn,.chip,.ic,.mini-btn{transition-duration:.2s}
  .rv{opacity:1!important;transform:none!important}
 }
 
+
+/* Navigation fix: visible brand and Home on every breakpoint */
+.hdr .logo{color:#000!important}
+.hdr.clear .logo{color:#fff!important}
+.hdr .logo .lt{color:inherit!important;animation:lt .55s ease both!important;animation-delay:0s!important;filter:none!important}
+.drawer.left .dr-hd .logo{color:#F6F4F1!important;display:inline-flex!important;visibility:visible!important;opacity:1!important;font-family:Georgia,'Times New Roman',serif!important;font-size:16px!important;letter-spacing:.22em!important;margin:0!important;padding:0!important}
+.drawer.left .dr-hd .logo .lt{color:#F6F4F1!important;opacity:1!important;animation:none!important;filter:none!important;transform:none!important}
+.mm .mm-home{display:block;padding:16px 0 18px!important;margin-bottom:6px;border-bottom:1px solid rgba(249,92,75,.42)!important;color:#F95C4B!important;font-size:13px!important;letter-spacing:.2em!important;font-weight:700}
+.mm .mm-home::before{content:"←";display:inline-block;margin-right:12px;color:#F95C4B}
+@media(max-width:1180px){
+ .hdr .logo{display:inline-flex!important;visibility:visible!important;opacity:1!important}
+ .hdr-in{display:flex!important}
+ .burger{display:grid!important;flex:0 0 40px}
+ .hdr .logo{flex:1 1 auto;min-width:0;margin:0 auto!important;text-align:center;justify-content:center;white-space:nowrap}
+ .acts{flex:0 0 auto}
+}
+@media(max-width:720px){
+ .hdr .logo{font-size:15px!important;letter-spacing:.16em!important}
+ .drawer.left .dr-hd{min-height:68px;padding:16px 20px}
+ .mm .dr-body{padding:18px 22px calc(28px + env(safe-area-inset-bottom))}
+}
+@media(max-width:360px){.hdr .logo{font-size:13px!important;letter-spacing:.12em!important}}
+
 </style>
 </head>
 <body>
@@ -612,6 +635,7 @@ button,.btn,.chip,.ic,.mini-btn{transition-duration:.2s}
   <button class="ic burger" id="burger" aria-label="Open menu"><svg class="i"><use href="#i-menu"/></svg></button>
   <a href="#/home" class="logo" id="logo" aria-label="LUXE VOGUE — home"></a>
   <nav class="nav" id="nav" aria-label="Primary">
+   <a href="#/home" data-r="home">Home</a>
    <a href="#/women" data-r="women">Women</a>
    <a href="#/men" data-r="men">Men</a>
    <a href="#/shoes" data-r="shoes">Shoes</a>
@@ -652,6 +676,7 @@ button,.btn,.chip,.ic,.mini-btn{transition-duration:.2s}
 <div class="scrim" id="scrim"></div>
 <aside class="drawer left mm" id="mmenu" aria-label="Menu"><div class="dr-hd"><a href="#/home" class="logo" style="font-size:15px;letter-spacing:.3em">LUXE VOGUE</a><button class="ic" data-close aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button></div>
  <div class="dr-body">
+  <a href="#/home" class="mm-home">Home</a>
   <div class="mh">Shop</div><a href="#/women">Women</a><a href="#/men">Men</a><a href="#/shoes">Shoes &amp; Sneakers</a><a href="#/bags">Handbags &amp; Bags</a><a href="#/accessories">Belts &amp; Accessories</a><a href="#/jewellery">Jewellery &amp; Watches</a>
   <div class="mh">Weddings</div><a href="#/wedding-women">Women's Wedding Fashion</a><a href="#/wedding-men">Men's Wedding Fashion</a>
   <div class="mh">Marketplace</div><a href="#/designers">Independent Designers</a><a href="#/vendors">Vendor Stores</a><a href="#/ai">LUXE AI Stylist</a>
