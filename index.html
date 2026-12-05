@@ -590,6 +590,151 @@ button,.btn,.chip,.ic,.mini-btn{transition-duration:.2s}
 }
 @media(max-width:360px){.hdr .logo{font-size:13px!important;letter-spacing:.12em!important}}
 
+
+/* LUXE VOGUE — editorial landing page inspired by the supplied layout reference */
+.lv-hero{background:#F6F4F1;color:#000;min-height:clamp(620px,88vh,900px);display:grid;grid-template-columns:1fr 1.02fr;position:relative;padding:clamp(34px,5vw,72px) max(5vw,calc((100vw - 1380px)/2)) 72px;gap:4vw;align-items:center;overflow:hidden}
+.lv-hero-copy{position:relative;z-index:2;padding:4vw 0}
+.lv-hero-copy .eyebrow,.lv-intro .eyebrow,.lv-feature .eyebrow,.lv-reviews .eyebrow,.lv-service .eyebrow,.lv-editorial .eyebrow,.lv-cta .eyebrow{color:#F95C4B}
+.lv-word{font-family:Arial,Helvetica,sans-serif;font-size:clamp(76px,12vw,190px);line-height:.72;letter-spacing:-.105em;font-weight:800;margin:34px 0 30px}
+.lv-word i{font-style:normal;font-weight:300;letter-spacing:-.11em}
+.lv-hero-copy p{max-width:390px;color:#5f5a53;font-size:15px;margin:0 0 25px}
+.lv-hero-image{height:min(72vh,720px);min-height:430px;position:relative;background:#E4DED2}
+.lv-hero-image img{width:100%;height:100%;object-fit:cover;display:block}
+.lv-image-note{position:absolute;right:16px;bottom:16px;background:#F6F4F1;padding:12px 15px;font-size:9px;letter-spacing:.17em;line-height:1.8}
+.lv-scroll{position:absolute;left:5vw;bottom:22px;font-size:9px;letter-spacing:.2em;color:#6d675f;display:flex;align-items:center;gap:16px}
+.lv-scroll span{width:50px;height:1px;background:#F95C4B}
+.lv-intro{background:#F6F4F1}
+.lv-intro-grid{display:grid;grid-template-columns:.65fr 1.35fr;gap:8vw;align-items:start}
+.lv-intro-grid .h2{max-width:790px}
+.lv-intro-grid .h2 i{color:#F95C4B;font-style:normal}
+.lv-intro-grid .lead{max-width:610px;margin:25px 0;color:#625d55}
+.lv-intro-images{display:grid;grid-template-columns:1fr 1fr .8fr;gap:18px;margin-top:58px;align-items:stretch}
+.lv-intro-images>a{height:clamp(220px,28vw,370px);position:relative;overflow:hidden;background:#E4DED2}
+.lv-intro-images img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.lv-intro-images>a:hover img,.lv-editorial-grid>a:hover img{transform:scale(1.035)}
+.lv-intro-images>a span{position:absolute;left:14px;bottom:14px;background:#F6F4F1;padding:8px 10px;font-size:9px;letter-spacing:.16em}
+.lv-stat{background:#E4DED2;padding:clamp(22px,3vw,42px);display:flex;flex-direction:column;justify-content:center;gap:14px}
+.lv-stat b{font-family:Georgia,serif;font-size:clamp(36px,5vw,66px);font-weight:400}
+.lv-stat span,.lv-stat a{font-size:11px;color:#5c564f}
+.lv-feature{background:#E4DED2}
+.lv-feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,7vw,100px);align-items:center}
+.lv-feature-photo{height:clamp(400px,55vw,690px);position:relative;background:#c9c2b6}
+.lv-feature-photo img{width:100%;height:100%;object-fit:cover}
+.lv-feature-photo span{position:absolute;left:18px;bottom:18px;background:#F6F4F1;padding:10px 14px;font-size:9px;letter-spacing:.16em}
+.lv-feature-copy{max-width:500px}
+.lv-feature-copy p{color:#5e5952;margin:22px 0 30px}
+.lv-feature-copy ul{list-style:none;padding:0;margin:0 0 32px;border-top:1px solid rgba(0,0,0,.18)}
+.lv-feature-copy li{padding:15px 0;border-bottom:1px solid rgba(0,0,0,.18);font-size:11px;letter-spacing:.05em}
+.lv-feature-copy li b{color:#F95C4B;margin-right:18px}
+.lv-wordmark{background:#F6F4F1;text-align:center;padding-top:clamp(65px,9vw,120px);padding-bottom:clamp(65px,9vw,120px)}
+.lv-wordmark>div>div{font-family:Arial,sans-serif;font-weight:800;font-size:clamp(66px,16vw,220px);letter-spacing:-.11em;line-height:.9;margin:24px 0}
+.lv-wordmark>div>div span{font-weight:300}
+.lv-wordmark p{font-size:12px;color:#69635c}
+.lv-black{background:#000;color:#F6F4F1}
+.lv-black-grid{display:grid;grid-template-columns:.45fr 1fr 1.1fr;gap:4vw;align-items:center}
+.lv-black-no{font-size:clamp(64px,10vw,130px);font-weight:300;color:#F95C4B;letter-spacing:-.08em}
+.lv-black .eyebrow{color:#F95C4B}
+.lv-black .h2{margin:18px 0}
+.lv-black-grid>div:nth-child(2)>p{color:#c7c1b9;max-width:420px;font-size:13px}
+.lv-mini-links{display:flex;flex-direction:column;gap:12px;margin-top:28px}
+.lv-mini-links a{font-size:11px;border-bottom:1px solid rgba(255,255,255,.2);padding-bottom:12px}
+.lv-black-pics{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.lv-black-pics a{height:clamp(190px,25vw,320px);position:relative;overflow:hidden;border-radius:12px}
+.lv-black-pics img{width:100%;height:100%;object-fit:cover}
+.lv-black-pics span{position:absolute;bottom:10px;left:10px;background:#F6F4F1;color:#000;padding:8px;font-size:8px;letter-spacing:.1em}
+.lv-products{background:#F6F4F1}
+.lv-trending{background:#E4DED2}
+.lv-heading{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:34px}
+.lv-heading .h2{margin-top:10px}
+.lv-product-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.lv-product-grid .card{min-width:0}
+.lv-reviews{background:#F6F4F1}
+.lv-reviews-top{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:38px}
+.lv-rating{display:flex;align-items:center;gap:16px}
+.lv-rating>b{font-family:Georgia,serif;font-size:clamp(42px,6vw,76px);font-weight:400}
+.lv-rating>b span{font-size:20px;color:#F95C4B}
+.lv-rating small{font-size:10px;color:#706a62}
+.lv-review-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.lv-review-grid article{background:#E4DED2;padding:clamp(22px,4vw,42px)}
+.lv-review-grid article>span{color:#F95C4B;letter-spacing:.2em}
+.lv-review-grid blockquote{font-family:Georgia,serif;font-size:clamp(19px,2.5vw,29px);line-height:1.35;margin:22px 0}
+.lv-review-grid article>b,.lv-review-grid article>small{display:block;font-size:10px}
+.lv-review-grid article>small{color:#6d675f;margin-top:3px}
+.lv-service{background:#E4DED2}
+.lv-service-card{background:#F6F4F1;display:grid;grid-template-columns:1fr .8fr;align-items:center;gap:25px;padding:clamp(24px,4vw,54px);border-radius:8px}
+.lv-service-card>div{max-width:510px}
+.lv-service-card p,.lv-cta-card p{color:#625d55;margin:20px 0 25px}
+.lv-service-card img{width:100%;height:clamp(210px,30vw,370px);object-fit:cover}
+.lv-benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:36px}
+.lv-benefits>div{border-top:1px solid rgba(0,0,0,.2);padding-top:15px}
+.lv-benefits b{color:#F95C4B;font-size:10px}
+.lv-benefits h3{font-family:Georgia,serif;font-weight:400;font-size:18px;margin:12px 0 6px}
+.lv-benefits p{font-size:11px;color:#69635c}
+.lv-editorial{background:#000;color:#F6F4F1}
+.lv-editorial .eyebrow{color:#F95C4B}
+.lv-editorial-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.lv-editorial-grid>a{height:clamp(210px,30vw,370px);position:relative;overflow:hidden;background:#222}
+.lv-editorial-grid img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.lv-editorial-grid span{position:absolute;left:12px;bottom:12px;background:#F6F4F1;color:#000;padding:9px 11px;font-size:9px;letter-spacing:.13em}
+.lv-cta{background:#F6F4F1}
+.lv-cta-card{background:#E4DED2;display:grid;grid-template-columns:1fr .75fr;align-items:center;gap:25px;padding:clamp(26px,5vw,64px)}
+.lv-cta-card>div{max-width:490px}
+.lv-cta-card img{width:100%;height:clamp(220px,30vw,370px);object-fit:cover}
+.lv-news{background:#000;color:#F6F4F1;padding:clamp(60px,9vw,115px) 0}
+.lv-news .eyebrow{color:#F95C4B}
+.lv-news .h2{margin:18px 0}
+.lv-news p{color:#c9c3bb;max-width:440px;margin-bottom:24px}
+.lv-news .nl{display:flex;gap:10px;max-width:560px}
+.lv-news .nl input{flex:1;min-width:0;background:transparent;border:1px solid rgba(255,255,255,.4);padding:14px 16px;color:#fff}
+.lv-news .nl input::placeholder{color:#aaa}
+.lv-categories{background:#F6F4F1}
+.lv-category-links{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
+.lv-category-links a{display:flex;justify-content:space-between;padding:18px 4px;border-bottom:1px solid var(--line);font-family:Georgia,serif;font-size:clamp(16px,2vw,23px)}
+.lv-category-links a:nth-child(odd){margin-right:28px}
+.lv-category-links a span{color:#F95C4B}
+@media(max-width:850px){
+ .lv-hero{grid-template-columns:1fr 1fr;min-height:640px;padding-left:24px;padding-right:24px;gap:20px}
+ .lv-word{font-size:clamp(64px,11vw,110px)}
+ .lv-intro-grid{gap:30px}
+ .lv-black-grid{grid-template-columns:.25fr 1fr}
+ .lv-black-pics{grid-column:2}
+ .lv-product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:600px){
+ .lv-hero{display:flex;flex-direction:column;align-items:stretch;gap:18px;min-height:0;padding:34px 18px 58px}
+ .lv-hero-copy{padding:8px 0 0}
+ .lv-word{font-size:clamp(78px,22vw,132px);margin:26px 0}
+ .lv-hero-copy p{font-size:13px;max-width:330px}
+ .lv-hero-image{height:clamp(300px,100vw,430px);min-height:0}
+ .lv-scroll{left:18px;bottom:20px;font-size:8px}
+ .lv-intro-grid{grid-template-columns:1fr;gap:18px}
+ .lv-intro-images{grid-template-columns:1fr 1fr;gap:10px;margin-top:30px}
+ .lv-intro-images>a{height:220px}
+ .lv-stat{grid-column:span 2;min-height:150px}
+ .lv-feature-grid{grid-template-columns:1fr;gap:28px}
+ .lv-feature-photo{height:380px}
+ .lv-feature-copy{padding:0 4px}
+ .lv-wordmark>div>div{font-size:21vw}
+ .lv-black-grid{grid-template-columns:1fr;gap:20px}
+ .lv-black-no{font-size:70px}
+ .lv-black-pics{grid-column:auto}
+ .lv-black-pics a{height:210px}
+ .lv-heading,.lv-reviews-top{align-items:flex-start;flex-direction:column}
+ .lv-product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 10px}
+ .lv-rating{align-items:center}
+ .lv-review-grid{grid-template-columns:1fr}
+ .lv-service-card,.lv-cta-card{grid-template-columns:1fr;padding:22px}
+ .lv-service-card img,.lv-cta-card img{height:240px}
+ .lv-benefits{grid-template-columns:1fr;gap:16px}
+ .lv-editorial-grid{grid-template-columns:1fr 1fr}
+ .lv-editorial-grid>a{height:210px}
+ .lv-editorial-grid>a:last-child{grid-column:span 2;height:230px}
+ .lv-news .nl{flex-direction:column}
+ .lv-news .nl .btn{align-self:flex-start}
+ .lv-category-links{grid-template-columns:1fr}
+ .lv-category-links a:nth-child(odd){margin-right:0}
+}
+
 </style>
 </head>
 <body>
@@ -1318,47 +1463,29 @@ let CDT=null;
 function startCountdown(){clearInterval(CDT);const tick=()=>{const els=$$('[data-cd]');if(!els.length){clearInterval(CDT);return}const n=new Date(),e=new Date(n);e.setHours(23,59,59,999);let s=Math.max(0,Math.floor((e-n)/1e3));const v=[Math.floor(s/3600),Math.floor(s%3600/60),s%60].map(x=>String(x).padStart(2,'0'));els.forEach(el=>{el.innerHTML=['Hours','Mins','Secs'].map((l,i)=>`<div><b>${v[i]}</b><small>${l}</small></div>`).join('')})};tick();CDT=setInterval(tick,1000)}
 ROUTES.home=()=>{
  setTitle('Luxury Has No Limits.');
- const L=(f,n=10)=>PRODUCTS.filter(p=>inStock(p)&&f(p)).slice(0,n),T=[['shield','100% Authentic','Certified pieces, always.'],['truck','Free Delivery','Port Harcourt over ₦150,000.'],['globe','Worldwide','NGN · USD · GBP · EUR.'],['spark','LUXE AI Stylist','Your stylist, always on.'],['lock','Secure Checkout','Demo checkout · no real payments.']];
- const feat=[findIn('Gilded Hour Mermaid Gown','women'),findIn('Midnight Three-Piece Suit','men'),findIn('Diamond Solitaire Ring','jewellery')];
- const designers=VENDORS.filter(v=>!v.official).slice(0,4),offs=L(p=>p.official,10);
+ const L=(f,n=10)=>PRODUCTS.filter(p=>inStock(p)&&f(p)).slice(0,n);
  const herA=findIn('Gilded Hour Mermaid Gown','women'),herB=findIn('Midnight Three-Piece Suit','men');
+ const designers=VENDORS.filter(v=>!v.official).slice(0,3),offs=L(p=>p.official,6);
  app().innerHTML=`
- <section class="hero"><img class="hero-bg" src="${IMG(POOL.hero,2000,1200)}" alt="Couple in black luxury formal wear — LUXE VOGUE campaign" fetchpriority="high"><div class="hero-ov"></div>
-  <div class="wrap hero-in"><div class="hero-t"><span class="eyebrow" style="color:var(--gold);display:block;margin-bottom:22px;line-height:2">The LUXE VOGUE<br>2026 Edit</span><h1 class="display">Luxury<br>has no<br>limits.</h1><p class="hero-p">Couture, tailoring, fine jewellery and international wedding fashion — for Nigeria and the world.</p><div class="hero-b"><a class="btn btn-white" href="#/women">Shop now ${AR}</a><button class="btn btn-ghost" data-ai="Style me for a wedding"><svg class="i"><use href="#i-spark"/></svg> Ask LUXE AI</button></div></div>
-  <div class="hero-side">SEE<br>STYLE<br>TRY<br>WEAR<br>GO FURTHER<i></i></div></div></section>
- <section class="sec sand" style="padding-top:clamp(40px,6vw,80px)"><div class="wrap">
-  <span class="eyebrow rv" style="color:var(--mute)">The LUXE VOGUE Collection</span>
-  <div class="coll-hd"><h2 class="display rv" style="font-size:clamp(38px,7.4vw,108px)">Same luxury.<br>Your style.</h2><p class="lead rv d1">Personalise your wardrobe with pieces from our Official Store and verified independent designers. Every item includes authenticity information, honest pricing and concierge support on WhatsApp.</p></div>
-  <div class="grid3">${feat.map(p=>`<div>${card(p)}</div>`).join('')}</div>
-  <div class="feats rv">${T.map(t=>`<div><svg class="i" style="width:34px;height:34px;stroke-width:1.2"><use href="#i-${t[0]}"/></svg><b>${t[1]}</b><small>${t[2]}</small></div>`).join('')}</div></div></section>
- <section class="sec"><div class="wrap">${secHead('Just landed','New arrivals','Shop all','#/women')}${rail(L(p=>p.isNew,10))}</div></section>
- <section class="sec beige"><div class="wrap">${secHead('What the world is wearing','Trending now','Shop women','#/women')}${rail(L(p=>p.trending,10))}</div></section>
- <section class="sec"><div class="wrap">${secHead('Loved by our customers','Best sellers','Shop men','#/men')}${rail(L(p=>p.best,10))}</div></section>
- <section class="sec sand"><div class="wrap">${secHead('Women · Dresses, gowns & more',"Women's fashion",'Explore women','#/women')}${rail(L(p=>p.dept==='women',10))}</div></section>
- <section class="sec"><div class="wrap">${secHead('Men · Tailored & traditional',"Men's fashion",'Explore men','#/men')}${rail(L(p=>p.dept==='men',10))}</div></section>
- <section class="sec dark" id="flash"><div class="wrap">
-  <div class="sec-hd rv"><div><span class="eyebrow">Today only · Limited stock</span><h2 class="h2">Flash sales</h2></div><div class="cd" data-cd></div></div>
-  <div class="rail">${L(p=>p.flash,8).map(p=>card(p)).join('')}</div></div></section>
- <section class="sec"><div class="wrap">${secHead('Footwear','Shoes & sneakers','Shop shoes','#/shoes')}${rail(L(p=>p.dept==='shoes',10))}</div></section>
- <section class="sec beige"><div class="wrap">${secHead('Leather goods','Handbags & bags','Shop bags','#/bags')}${rail(L(p=>p.dept==='bags',10))}</div></section>
- <section class="sec"><div class="wrap">${secHead('Fine jewellery · 100% authentic','Jewellery & watches','Shop jewellery','#/jewellery')}${rail(L(p=>p.dept==='jewellery',12))}</div></section>
- <section class="sec dark"><div class="wrap"><div class="official"><div class="official-t rv"><span class="eyebrow">LUXE VOGUE Official Collection</span><h2 class="h2" style="margin:14px 0 18px">Curated by Riya.<br>Authenticated for you.</h2><p style="color:#cfc8ba;max-width:420px;margin-bottom:24px">The official store brings together our most-requested pieces — each one checked, packed in signature gold-edged boxes and backed by concierge support.</p><a class="btn btn-gold" href="#/vendors">Visit official store ${AR}</a></div><div class="rail rail2">${offs.map(p=>card(p)).join('')}</div></div></div></section>
- <section class="sec sand"><div class="wrap"><div class="sec-hd rv"><div><span class="eyebrow">Style it your way</span><h2 class="h2">Complete your look</h2></div><div class="tabs" id="lookTabs" style="border:0"><button class="on" data-look="w">For her</button><button data-look="m">For him</button></div></div><div id="lookBox">${lookBlock(herA)}</div></div></section>
- <section class="sec"><div class="wrap"><div class="sec-hd rv"><div><span class="eyebrow">Exclusive collections</span><h2 class="h2">Occasions that<br>deserve more</h2></div></div>
-  <div class="excl"><a class="tile rv" href="#/wedding-women?cat=m"><img src="${IMG(28863326,900,1200)}" alt="" loading="lazy"><div><span class="eyebrow">34 countries</span><h3>The Bridal Atelier</h3><span class="link-arrow">Shop women's weddings ${AR}</span></div></a>
-  <a class="tile rv d1" href="#/wedding-men"><img src="${IMG(37036211,900,1200)}" alt="" loading="lazy"><div><span class="eyebrow">Heritage &amp; modern</span><h3>Groom &amp; Tradition</h3><span class="link-arrow">Shop men's weddings ${AR}</span></div></a>
-  <a class="tile rv d2" href="#/jewellery"><img src="${IMG(30746014,900,1200)}" alt="" loading="lazy"><div><span class="eyebrow">18K · 22K · 24K</span><h3>Fine Jewellery Vault</h3><span class="link-arrow">Shop jewellery ${AR}</span></div></a></div></div></section>
- <section class="sec beige"><div class="wrap"><div class="sec-hd rv"><div><span class="eyebrow">Independent designers</span><h2 class="h2">Made by makers,<br>chosen by us</h2></div><a class="link-arrow" href="#/designers">Meet all designers ${AR}</a></div>
-  <div class="dgrid">${designers.map((v,i)=>`<a class="dcard rv d${i%3}" href="#/vendor/${v.id}"><img src="${v.img}" alt="${esc(v.name)}" loading="lazy"><div><span class="eyebrow">${esc(v.city)}</span><h3>${esc(v.name)}</h3><small>${esc(v.spec)}</small></div></a>`).join('')}</div></div></section>
- <section class="sec"><div class="wrap"><div class="sec-hd rv"><div><span class="eyebrow">Marketplace</span><h2 class="h2">Featured vendors</h2></div><a class="link-arrow" href="#/vendors">All vendor stores ${AR}</a></div>
-  <div class="vgrid">${VENDORS.slice(0,4).map(v=>`<a class="vcard rv" href="#/vendor/${v.id}"><span class="vlogo">${v.official?'LV':v.name.split(' ').map(w=>w[0]).slice(0,2).join('')}</span><b>${esc(v.name)}</b><small>${esc(v.city)} · ${vcount(v.id)} products</small>${stars(v.rating)}<span class="pill-s ${v.official?'ok':'info'}">${v.official?'Official Store':'Verified Independent Vendor'}</span></a>`).join('')}</div></div></section>
- <section class="sec dark ai-teaser"><div class="wrap"><div class="ai-t"><div class="rv"><span class="eyebrow">LUXE AI · Personal stylist</span><h2 class="h2" style="margin:14px 0 18px">A stylist who knows<br>the whole catalogue.</h2><p style="color:#cfc8ba;max-width:460px;margin-bottom:26px">Ask for a wedding look, an outfit under ₦100,000, a gift or the perfect accessories. LUXE AI only recommends real pieces — with real prices and availability.</p><div class="ai-pr">${['Style me for a wedding','Outfit under ₦100,000','Complete my look'].map(s=>`<button data-ai="${s}">${s}</button>`).join('')}</div></div>
-  <div class="ai-mock rv d1"><div class="msg u">Outfit under ₦100,000</div><div class="msg b"><div class="tx">Here is a look with matching accessories inside your budget…</div></div><a class="btn btn-gold" style="margin-top:14px" href="#/ai">Open LUXE AI ${AR}</a></div></div></div></section>
- <section class="sec"><div class="wrap"><div class="sec-hd rv"><div><span class="eyebrow">Fashion editorial</span><h2 class="h2">The black &amp; gold issue</h2></div></div>
-  <div class="edit"><a class="rv" href="#/women"><img src="${IMG(29476235,900,1200)}" alt="" loading="lazy"><div><span class="eyebrow">Women</span><h3>After-dark elegance</h3></div></a><a class="rv d1" href="#/men"><img src="${IMG(36782412,900,1200)}" alt="" loading="lazy"><div><span class="eyebrow">Men</span><h3>The sharp edit</h3></div></a><a class="rv d2" href="#/jewellery"><img src="${IMG(32610505,900,1200)}" alt="" loading="lazy"><div><span class="eyebrow">Jewellery</span><h3>Gold, redefined</h3></div></a></div></div></section>
- <section class="sec sand"><div class="wrap"><div class="sec-hd rv"><div><span class="eyebrow">Sample customer reviews (demo)</span><h2 class="h2">Words from<br>our clients</h2></div></div>
-  <div class="revs">${[['Chiamaka O.','Port Harcourt','The gown fit like it was made for me. Delivery in PH was next-day and the packaging felt like a boutique in Paris.',5],['Tunde A.','Lagos','Agbada set arrived exactly as pictured. Riya on WhatsApp helped with sizing in minutes.',5],['Sarah M.','London','Ordered a wedding outfit for my sister in Abuja — shipping and communication were flawless.',5],['Amina K.','Dubai','LUXE AI built a full outfit inside my budget and every piece was actually in stock. Impressive.',4],['Emeka N.','Houston','The 22K chain is beautiful. The certificate card made it a perfect gift.',5],['Linda P.','Toronto','Love the currency switch — I could see everything in CAD-friendly USD before checking out.',5]].map((r,i)=>`<figure class="rev rv d${i%3}"><div class="stars">${'<svg class="i"><use href="#i-star"/></svg>'.repeat(r[3])}</div><blockquote>“${r[2]}”</blockquote><figcaption><b>${r[0]}</b> · ${r[1]}</figcaption></figure>`).join('')}</div></div></section>
- <section class="news"><img src="${IMG(36782412,1800,1000)}" alt="" loading="lazy"><div class="news-ov"></div><div class="wrap news-in"><div class="news-l">PEOPLE<br>STYLE<br>PLACES<br>A BOLDER<br>TOMORROW<i></i></div><div class="news-r"><h2 class="display" style="font-size:clamp(34px,5.4vw,78px)">More style<br>every day</h2><p style="margin:16px 0 22px;color:#e6e0d3;max-width:420px">Join the LUXE VOGUE circle for early access to drops, flash sales and styling notes from Riya.</p><form class="nl" data-news><input type="email" placeholder="Your email address" aria-label="Email address" required><button class="btn btn-white">Join us ${AR}</button></form></div></div></section>`;
+ <section class="lv-hero">
+  <div class="lv-hero-copy"><span class="eyebrow">THE LUXE VOGUE EDIT · 2026</span><h1 class="lv-word">LUXE<br><i>VOGUE</i></h1><p>Considered fashion. Exceptional craftsmanship. A wardrobe that feels unmistakably yours.</p><div class="hero-b"><a class="btn btn-dark" href="#/women">Discover the edit ${AR}</a><button class="btn btn-line" data-ai="Build a complete luxury outfit for me">Find my style</button></div></div>
+  <div class="lv-hero-image"><img src="${IMG(POOL.hero,1400,1200)}" alt="LUXE VOGUE luxury fashion campaign" fetchpriority="high"><span class="lv-image-note">THE NEW SEASON<br>01 / 06</span></div>
+  <div class="lv-scroll">A MORE PERSONAL KIND OF LUXURY <span></span></div>
+ </section>
+ <section class="lv-intro sec"><div class="wrap lv-intro-grid"><span class="eyebrow">01 — OUR POINT OF VIEW</span><div><h2 class="h2">Luxury is not about having more. It is about choosing <i>better.</i></h2><p class="lead">We bring together exceptional fashion, independent designers and considered details. Discover pieces selected for how they look, how they feel and how they become part of your story.</p><a class="link-arrow" href="#/designers">Meet the designers ${AR}</a></div></div>
+  <div class="wrap lv-intro-images"><a href="#/women"><img src="${IMG(28863326,850,900)}" alt="Women's occasionwear" loading="lazy"><span>01 / WOMEN</span></a><a href="#/men"><img src="${IMG(37036211,850,900)}" alt="Modern menswear" loading="lazy"><span>02 / MEN</span></a><div class="lv-stat"><b>01—04</b><span>Curated categories<br>One considered destination</span><a href="#/shoes">Explore the collection ${AR}</a></div></div>
+ </section>
+ <section class="lv-feature sec"><div class="wrap lv-feature-grid"><div class="lv-feature-photo"><img src="${IMG(30746014,1200,1400)}" alt="Luxury jewellery detail" loading="lazy"><span>THE ART OF THE DETAIL</span></div><div class="lv-feature-copy"><span class="eyebrow">02 — THE COLLECTION</span><h2 class="h2">Pieces that make the whole look.</h2><p>From a beautifully cut silhouette to the final finishing touch, find the pieces that bring your personal style together.</p><ul><li><b>01</b> Thoughtful design and detail</li><li><b>02</b> Verified independent designers</li><li><b>03</b> Authenticity information</li><li><b>04</b> Concierge styling support</li></ul><a class="btn btn-dark" href="#/women">Explore the collection ${AR}</a></div></div></section>
+ <section class="lv-wordmark sec"><div class="wrap"><span class="eyebrow">LUXE VOGUE · EST. FOR YOUR NEXT CHAPTER</span><div>LUXE<span>VOGUE</span></div><p>Good style is personal. Finding it should feel effortless.</p></div></section>
+ <section class="lv-black sec"><div class="wrap lv-black-grid"><div class="lv-black-no">01</div><div><span class="eyebrow">03 — THE LUXE EXPERIENCE</span><h2 class="h2">Your wardrobe.<br>Your point of view.</h2><p>Shop the edit, build a complete look or let our AI stylist help you find the right pieces for the occasion and your budget.</p><div class="lv-mini-links"><a href="#/ai">Meet your AI stylist ${AR}</a><a href="#/vendors">Discover our designers ${AR}</a></div></div><div class="lv-black-pics"><a href="#/wedding-women"><img src="${IMG(28863326,700,800)}" alt="Bridal fashion" loading="lazy"><span>THE BRIDAL ATELIER</span></a><a href="#/wedding-men"><img src="${IMG(36782412,700,800)}" alt="Formal menswear" loading="lazy"><span>GROOM &amp; TRADITION</span></a></div></div></section>
+ <section class="sec lv-products"><div class="wrap"><div class="lv-heading"><div><span class="eyebrow">04 — JUST ARRIVED</span><h2 class="h2">The latest pieces.</h2></div><a class="link-arrow" href="#/women">Shop new arrivals ${AR}</a></div><div class="grid lv-product-grid">${L(p=>p.isNew,4).map(p=>card(p)).join('')}</div></div></section>
+ <section class="sec lv-trending"><div class="wrap"><div class="lv-heading"><div><span class="eyebrow">05 — MOST LOVED</span><h2 class="h2">Chosen with intention.</h2></div><a class="link-arrow" href="#/men">Explore best sellers ${AR}</a></div><div class="grid lv-product-grid">${L(p=>p.best,4).map(p=>card(p)).join('')}</div></div></section>
+ <section class="sec lv-reviews"><div class="wrap"><div class="lv-reviews-top"><div><span class="eyebrow">06 — THE LUXE COMMUNITY</span><h2 class="h2">A good feeling,<br>well dressed.</h2></div><div class="lv-rating"><b>4.9<span>/5</span></b><small>Customer experience<br>Sample rating · demo</small></div></div><div class="lv-review-grid">${[['Chiamaka O.','Port Harcourt','The gown fit like it was made for me. The packaging felt like a boutique experience.'],['Tunde A.','Lagos','The outfit arrived as pictured. The sizing support made choosing easy.']].map(r=>`<article><span>★★★★★</span><blockquote>“${r[2]}”</blockquote><b>${r[0]}</b><small>${r[1]}</small></article>`).join('')}</div></div></section>
+ <section class="lv-service sec"><div class="wrap"><div class="lv-service-card"><div><span class="eyebrow">07 — PERSONAL CONCIERGE</span><h2 class="h2">How can we help you find your style?</h2><p>From choosing the right fit to building a complete occasion look, thoughtful support is only a message away.</p><a class="btn btn-dark" href="#/ai">Talk to your stylist ${AR}</a></div><img src="${IMG(POOL.hero,900,900)}" alt="LUXE VOGUE styling" loading="lazy"></div><div class="lv-benefits"><div><b>01</b><h3>Authenticity first</h3><p>Clear product details and vendor verification.</p></div><div><b>02</b><h3>Style assistance</h3><p>Personalised ideas for every occasion.</p></div><div><b>03</b><h3>Worldwide outlook</h3><p>Currency options for local and international shoppers.</p></div></div></div></section>
+ <section class="sec lv-editorial"><div class="wrap"><div class="lv-heading"><div><span class="eyebrow">08 — JOURNAL &amp; INSPIRATION</span><h2 class="h2">Ideas, research<br>&amp; perspectives.</h2></div><a class="link-arrow" href="#/designers">Explore the marketplace ${AR}</a></div><div class="lv-editorial-grid"><a href="#/women"><img src="${IMG(29476235,800,900)}" alt="Evening fashion editorial" loading="lazy"><span>01 / THE EVENING EDIT</span></a><a href="#/men"><img src="${IMG(36782412,800,900)}" alt="Modern tailoring editorial" loading="lazy"><span>02 / MODERN TAILORING</span></a><a href="#/jewellery"><img src="${IMG(32610505,800,900)}" alt="Jewellery editorial" loading="lazy"><span>03 / THE FINISHING TOUCH</span></a></div></div></section>
+ <section class="lv-cta sec"><div class="wrap lv-cta-card"><div><span class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</span><h2 class="h2">Find the pieces<br>that feel like you.</h2><p>Discover the collection, meet independent designers and create a look that is entirely your own.</p><a class="btn btn-dark" href="#/women">Start exploring ${AR}</a></div><img src="${IMG(POOL.hero,900,1000)}" alt="Luxury fashion collection" loading="lazy"></div></section>
+ <section class="lv-news"><div class="wrap"><span class="eyebrow">THE LUXE LETTER</span><h2 class="h2">A little more style<br>in your inbox.</h2><p>New arrivals, designer stories and considered inspiration. No noise, just the good things.</p><form class="nl" data-news><input type="email" placeholder="Your email address" aria-label="Email address" required><button class="btn btn-dark">Join the list ${AR}</button></form></div></section>
+ <section class="lv-categories sec"><div class="wrap"><div class="lv-heading"><div><span class="eyebrow">09 — SHOP THE WORLD OF LUXE</span><h2 class="h2">Explore every detail.</h2></div></div><div class="lv-category-links"><a href="#/women">Women <span>${AR}</span></a><a href="#/men">Men <span>${AR}</span></a><a href="#/shoes">Shoes &amp; sneakers <span>${AR}</span></a><a href="#/bags">Handbags &amp; bags <span>${AR}</span></a><a href="#/jewellery">Jewellery &amp; watches <span>${AR}</span></a><a href="#/wedding-women">Wedding fashion <span>${AR}</span></a><a href="#/vendors">Independent designers <span>${AR}</span></a><a href="#/vendors">Vendor stores <span>${AR}</span></a><a href="#/vendor-dashboard">Vendor dashboard <span>${AR}</span></a><a href="#/admin">Admin dashboard <span>${AR}</span></a></div></div></section>`;
  startCountdown();
  $('#lookTabs').addEventListener('click',e=>{const b=e.target.closest('[data-look]');if(!b)return;$$('#lookTabs button').forEach(x=>x.classList.toggle('on',x===b));$('#lookBox').innerHTML=lookBlock(b.dataset.look==='w'?herA:herB);updateBadges()});
 };
