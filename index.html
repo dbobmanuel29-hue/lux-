@@ -790,6 +790,83 @@ button,.btn,.chip,.ic,.mini-btn{transition-duration:.2s}
   .card .add{font-size:9px!important}
 }
 
+
+/* Whole-site responsive pass: catalogue, account, vendor, admin, checkout and overlays */
+html{width:100%;overflow-x:hidden}
+body{width:100%;min-width:320px;overflow-x:hidden}
+img,video,canvas,svg{max-width:100%}
+button,input,select,textarea{max-width:100%;font:inherit}
+#app,.wrap,.page,.page-wrap,.content,.container{min-width:0;max-width:100%}
+#app{overflow-wrap:anywhere}
+#app img{max-width:100%;height:auto}
+#app table{width:100%;border-collapse:collapse}
+#app .table-wrap,#app .table-scroll,.table-wrap,.table-scroll{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+#app input,#app select,#app textarea{min-width:0}
+#app .grid{min-width:0}
+#app .btn,#app button{touch-action:manipulation}
+.fab-wa{background:#25D366!important;border-color:#25D366!important;color:#fff!important}
+.fab-wa svg,.soc a[href*="wa.me"] svg,.wa-link svg,.ai-wa a[href*="wa.me"] svg{color:#25D366!important;fill:none!important}
+.fab-wa svg{color:#fff!important;stroke:#fff!important}
+.soc a[href*="wa.me"]{color:#25D366!important}
+.wa-link{color:#168A45!important}
+a[href*="wa.me"].btn,.ai-act[href*="wa.me"]{background:#25D366!important;border-color:#25D366!important;color:#fff!important}
+@media(max-width:1100px){
+ .wrap{width:min(100% - 40px,100%)}
+ #app .grid:not(.lv-product-grid){grid-template-columns:repeat(2,minmax(0,1fr))}
+ #app .cols-3,#app .three-col{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #app .sidebar-layout{grid-template-columns: minmax(210px,.32fr) minmax(0,1fr)}
+ #app .admin-layout,#app .dashboard-layout{grid-template-columns: minmax(190px,.28fr) minmax(0,1fr)}
+}
+@media(max-width:760px){
+ .wrap{width:calc(100% - 32px)}
+ #app{padding-bottom:env(safe-area-inset-bottom)}
+ #app .sidebar-layout,#app .admin-layout,#app .dashboard-layout,
+ #app .two-col,#app .split-layout,#app .detail-layout{grid-template-columns:minmax(0,1fr)!important}
+ #app .sidebar{position:static!important;width:100%;max-width:none}
+ #app .grid:not(.lv-product-grid),#app .cols-3,#app .three-col{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ #app .panel,#app .card-panel,#app .form-card{min-width:0;padding:18px}
+ #app .page-head,#app .section-head{align-items:flex-start;gap:12px;flex-wrap:wrap}
+ #app .page-head h1,#app h1{font-size:clamp(25px,7vw,38px);line-height:1.12}
+ #app h2{font-size:clamp(21px,5.5vw,30px)}
+ #app .actions,#app .toolbar{flex-wrap:wrap;gap:8px}
+ #app .actions>* ,#app .toolbar>*{min-width:0}
+ #app .form-row,#app .field-row{grid-template-columns:minmax(0,1fr)!important}
+ #app .modal .box,#modal .box{width:min(100% - 24px,680px);max-height:calc(100dvh - 24px);overflow:auto}
+ .drawer{max-width:min(92vw,440px)}
+ .ai-panel{max-width:calc(100vw - 20px)}
+ .ftr-top{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+ .ftr-bot{flex-direction:column;gap:10px}
+ .fabs{right:12px;bottom:calc(14px + env(safe-area-inset-bottom))}
+ .fab-wa,.fab-ai{width:54px;height:54px}
+}
+@media(max-width:520px){
+ .wrap{width:calc(100% - 28px)}
+ #app .grid:not(.lv-product-grid),#app .cols-3,#app .three-col{grid-template-columns:minmax(0,1fr)!important}
+ #app .product-grid,#app .catalog-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:16px 9px}
+ #app .filters,#app .filter-bar{display:flex;flex-wrap:wrap;gap:8px}
+ #app .filters>* ,#app .filter-bar>*{flex:1 1 125px;min-width:0}
+ #app .product-detail,#app .product-view{grid-template-columns:minmax(0,1fr)!important}
+ #app .product-detail img,#app .product-view img{width:100%;height:auto;object-fit:contain}
+ #app .btn,#app button.btn{min-height:42px}
+ #app .form-actions{display:grid;grid-template-columns:1fr}
+ #app .form-actions>*{width:100%}
+ #app table{font-size:12px}
+ #app th,#app td{padding:9px 8px;white-space:normal}
+ .ftr-top{grid-template-columns:minmax(0,1fr)!important}
+ .ftr-top>div{min-width:0}
+ .ann{font-size:9px}
+ .fab-wa,.fab-ai{width:50px;height:50px}
+}
+@media(max-width:360px){
+ .wrap{width:calc(100% - 22px)}
+ #app .product-grid,#app .catalog-grid{gap:14px 7px}
+ #app .btn{padding-left:10px;padding-right:10px;font-size:10px}
+ .hdr-in{gap:4px}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+
 </style>
 </head>
 <body>
